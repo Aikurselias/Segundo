@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Måns är cool</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            font-size: 80px;
+            margin-bottom: 40px;
+        }
+
+        .gubbe {
+            font-size: 80px;
+            animation: hoppa 1s infinite;
+        }
+
+        @keyframes hoppa {
+            0%   { transform: translateY(0); }
+            50%  { transform: translateY(-60px); }
+            100% { transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>måns är cool</h1>
+
+    <div class="gubbe">🧍‍♂️</div>
+
+</body>
+</html>
